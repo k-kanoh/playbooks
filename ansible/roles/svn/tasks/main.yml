@@ -1,0 +1,3 @@
+- name: Subversionのインストール
+  apt:
+    name: subversion
